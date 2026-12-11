@@ -11,6 +11,6 @@ Direct link to an image:
 `https://raw.githubusercontent.com/<user>/crossscholl-stuff/main/covers/<file>.jpg`
 
 ## Conventions
-- File names in lowercase, words separated by hyphens, no spaces
+- File names in mixed case allowed, but preferably use lowercase for new files, words separated by hyphens, no spaces
   (e.g. `kleiner-erdenwurm.jpg`)
 - jpg, png in portrait orientation
